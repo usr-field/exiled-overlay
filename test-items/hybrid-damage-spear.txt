@@ -1,0 +1,29 @@
+Item Class: Spears
+Rarity: Rare
+Rapture Edge
+Pronged Spear
+--------
+Physical Damage: 49-124 (augmented)
+Lightning Damage: 1-141 (lightning)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.55
+--------
+Requires: Level 72, 46 Str, 115 (unmet) Dex
+--------
+Item Level: 75
+--------
+Grants Skill: Spear Throw
+--------
+{ Prefix Modifier "Discharging" (Tier: 3) - Damage, Elemental, Lightning, Attack }
+Adds 1(1-8) to 141(111-152) Lightning Damage
+{ Prefix Modifier "Hunter's" (Tier: 3) - Attack }
++316(237-346) to Accuracy Rating
+{ Prefix Modifier "Annealed" (Tier: 4) - Damage, Physical, Attack }
+Adds 19(13-20) to 35(23-35) Physical Damage
+{ Suffix Modifier "of the Champion" (Tier: 1) }
+Causes 73(71-80)% increased Stun Buildup
+{ Suffix Modifier "of the Sharpshooter" (Tier: 3) }
++2 to Level of all Projectile Skills
+{ Suffix Modifier "of Devouring" (Tier: 2) - Mana }
+Gain 30(28-35) Mana per enemy killed
+

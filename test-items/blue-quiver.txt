@@ -1,0 +1,18 @@
+Item Class: Quivers
+Rarity: Magic
+Polar Broadhead Quiver of Victory
+--------
+Requires: Level 52
+--------
+Item Level: 74
+--------
+{ Implicit Modifier - Damage, Physical, Attack }
+Adds 1 to 3 Physical Damage to Attacks
+--------
+{ Prefix Modifier "Polar" (Tier: 2) - Damage, Elemental, Cold, Attack }
+Adds 19(16-20) to 31(25-31) Cold damage to Attacks
+{ Suffix Modifier "of Victory" (Tier: 5) - Life }
+Gain 7(7-9) Life per enemy killed
+--------
+Can only be equipped if you are wielding a Bow.
+

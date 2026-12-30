@@ -1,0 +1,30 @@
+Item Class: Waystones
+Rarity: Rare
+Cruel Crosscut
+Waystone (Tier 16)
+--------
+Revives Available: 0 (augmented)
+Item Rarity: +14% (augmented)
+Pack Size: +7% (augmented)
+Monster Rarity: +37% (augmented)
+Monster Effectiveness: +29% (augmented)
+Waystone Drop Chance: +70% (augmented)
+--------
+Item Level: 81
+--------
+{ Prefix Modifier "Shattering" }
+Monsters Break Armour equal to 25(25-30)% of Physical Damage dealt
+{ Prefix Modifier "Infernal" }
+Monsters deal 19(15-19)% of Damage as Extra Fire
+{ Prefix Modifier "Puncturing" }
+Monsters have 16(15-20)% chance to inflict Bleeding on Hit
+{ Suffix Modifier "Shocking" }
+Area has patches of Shocked Ground - Unscalable Value
+{ Suffix Modifier "of the Prism" }
++34(30-34)% Monster Elemental Resistances
+{ Suffix Modifier "of Obstruction" }
+Monsters take 29(26-30)% reduced Extra Damage from Critical Hits
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
+--------
+Corrupted

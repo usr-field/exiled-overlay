@@ -1,0 +1,19 @@
+Item Class: Support Gems
+Rarity: Gem
+Dominus' Grasp
+--------
+Support, Lineage, Projectile, Chaining
+Category: Dominus' Grasp
+--------
+Requires: Level 65
+Support Requirements: +5 Dex
+--------
+Supports Projectile skills and any other skills that Chain, causing them to Chain more times.
+--------
+Supported Skills Chain 100% more times
+--------
+The High Templar needed thousands of prisoners if his and
+Piety's experiments were to succeed. Conspiring on the
+matter, they decided to revive an age old tradition... exile.
+--------
+Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.

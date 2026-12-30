@@ -1,0 +1,11 @@
+Item Class: Augment
+Rarity: Currency
+Masterwork Rune
+--------
+Stack Size: 3/10
+Rune
+--------
+All Equipment: Upgrades a socketed Rune
+--------
+Place into an Augment Socket containing any tiered Rune to upgrade that Rune.
+Shift click to unstack.

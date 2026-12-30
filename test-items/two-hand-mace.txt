@@ -1,0 +1,29 @@
+Item Class: Two Hand Maces
+Rarity: Rare
+Wrath Wreck
+Disintegrating Maul
+--------
+Physical Damage: 117-142 (augmented)
+Cold Damage: 3-4 (cold)
+Critical Hit Chance: 8.00%
+Attacks per Second: 1.10
+--------
+Requires: Level 62, 70 (augmented) Str
+--------
+Item Level: 75
+--------
+{ Implicit Modifier }
+Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage
+--------
+{ Prefix Modifier "Overpowering" (Tier: 2) - Damage, Elemental, Fire, Cold, Lightning }
+113(100-119)% increased Elemental Damage with Attacks
+{ Prefix Modifier "Reaver's" (Tier: 6) - Damage, Physical, Attack }
+27(25-34)% increased Physical Damage
++49(47-72) to Accuracy Rating
+{ Prefix Modifier "Frosted" (Tier: 10) - Damage, Elemental, Cold, Attack }
+Adds 3(2-3) to 4(4-6) Cold Damage
+{ Suffix Modifier "of the Lamprey" (Tier: 2) - Life, Physical, Attack }
+Leeches 8.66(8-8.9)% of Physical Damage as Life
+{ Suffix Modifier "of the Proficient" (Tier: 1) }
+35% reduced Attribute Requirements
+

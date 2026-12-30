@@ -1,0 +1,35 @@
+Item Class: Wands
+Rarity: Unique
+Liminal Coil
+Twisted Wand
+--------
+Quality: +3% (augmented)
+--------
+Requires: Level 65, 114 Int
+--------
+Sockets: S 
+--------
+Item Level: 84
+--------
+30% increased Spell Damage (rune)
+--------
+Grants Skill: Level 18 Coiling Bolts
+--------
+{ Unique Modifier - Damage, Caster }
+109(71-113)% increased Spell Damage
+{ Unique Modifier - Caster, Speed }
+11(7-13)% increased Cast Speed
+{ Unique Modifier - Caster, Curse }
+Magnitudes of Curses you inflict are zero - Unscalable Value
+{ Unique Modifier - Curse }
+Curses you inflict ignore Curse limit - Unscalable Value
+{ Unique Modifier - Chaos, Caster }
+Spell Hits Gain 25(23-31)% of Damage as Extra Chaos Damage per Curse on target
+{ Unique Modifier - Physical, Caster }
+Spell Hits Gain 24(23-31)% of Damage as Extra Physical Damage per Curse on target
+--------
+In that moment, Viridi's bones became 
+branches, weaving over the Darkness. 
+She coiled around the nothing, 
+trapping it within her everything.
+

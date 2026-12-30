@@ -1,0 +1,17 @@
+Item Class: Augment
+Rarity: Currency
+Amanamu's Gaze
+--------
+Abyssal Eye
+Limited to: 1 Ancient Augment
+--------
+Requires: Level 60
+--------
+Helmets: Remove a Damaging Ailment when you use a Command Skill
+Body Armours: +2 to Armour per 1 Spirit
+Boots: 1% increased Movement Speed per 15 Spirit, up to a maximum of 40%
+Other Modifiers to Movement Speed except for Sprinting do not apply
+--------
+The Liege of the Lightless seeks dominion for the authority it brings.
+--------
+Place into an empty Augment Socket in an Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.

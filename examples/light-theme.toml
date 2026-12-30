@@ -1,0 +1,23 @@
+# A light theme for the overlay: warm paper, white cards, violet frame.
+# Copy this file into ~/.config/exiled-overlay/themes/ and pick it in
+# Settings > Appearance > Theme file.
+#
+# Theme files hold colours only (and an optional glow). Every colour is
+# #rrggbb. The overlay checks readability: a frame or price colour too
+# close to its background is darkened just enough to read.
+
+name = "Light"
+
+# The five colours (required)
+window = "#f4f1ea"   # warm paper
+cards  = "#ffffff"   # clean white cards
+frame  = "#5b48c8"   # violet, Theme Zero's colour family, darker for paper
+prices = "#8a5a00"   # dark antique gold, readable on white
+text   = "#1e1a2e"   # near-black ink
+
+# Optional: a soft glow inside the frame
+glow = false
+
+# Optional: set any colour role by name (see the themes guide)
+# [roles]
+# "rarity-unique" = "#9a4a10"

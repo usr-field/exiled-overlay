@@ -1,0 +1,31 @@
+Item Class: Crossbows
+Rarity: Rare
+Blight Core
+Twin Crossbow
+--------
+Physical Damage: 20-82
+Elemental Damage: 63-120 (cold), 4-59 (lightning)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.60
+Reload Time: 1.10
+--------
+Requires: Level 54, 53 Str, 53 Dex
+--------
+Item Level: 76
+--------
+{ Implicit Modifier - Attack }
+Loads an additional bolt
+--------
+{ Prefix Modifier "Polar" (Tier: 3) - Damage, Elemental, Cold, Attack }
+Adds 63(60-80) to 120(92-121) Cold Damage
+{ Prefix Modifier "Unleashed" (Tier: 3) - Damage, Elemental, Fire, Cold, Lightning }
+93(86-99)% increased Elemental Damage with Attacks
+{ Prefix Modifier "Crackling" (Tier: 7) - Damage, Elemental, Lightning, Attack }
+Adds 4(1-4) to 59(53-76) Lightning Damage
+{ Suffix Modifier "of Devouring" (Tier: 2) - Mana }
+Gain 32(28-35) Mana per enemy killed
+{ Suffix Modifier "of the Gorilla" (Tier: 4) - Attribute }
++23(21-24) to Strength
+{ Suffix Modifier "of the Vampire" (Tier: 1) - Life, Physical, Attack }
+Leeches 9.64(9-9.9)% of Physical Damage as Life
+

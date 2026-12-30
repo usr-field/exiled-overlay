@@ -1,0 +1,19 @@
+Item Class: Jewels
+Rarity: Rare
+Entropy Prism
+Time-Lost Sapphire
+--------
+Radius: Small
+--------
+Item Level: 78
+--------
+{ Prefix Modifier "Iconic" (Tier: 1) - Aura }
+Notable Passive Skills in Radius also grant 8(8-12)% increased Presence Area of Effect
+{ Prefix Modifier "Mystic" (Tier: 1) - Damage, Caster }
+Small Passive Skills in Radius also grant 1(1-2)% increased Spell Damage
+{ Suffix Modifier "of Offering" (Tier: 1) - Minion }
+Notable Passive Skills in Radius also grant Offering Skills have 8(6-12)% increased Duration
+{ Suffix Modifier "of Snowbreathing" (Tier: 1) - Elemental, Cold, Ailment }
+Small Passive Skills in Radius also grant 4(2-4)% increased Freeze Threshold
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

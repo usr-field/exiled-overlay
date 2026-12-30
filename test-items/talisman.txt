@@ -1,0 +1,27 @@
+Item Class: Talismans
+Rarity: Rare
+Rage Pelt
+Cruel Talisman
+--------
+Physical Damage: 163-265 (augmented)
+Fire Damage: 42-69 (fire)
+Critical Hit Chance: 8.00%
+Attacks per Second: 1.25
+--------
+Requires: Level 63, 72 Str, 51 Int
+--------
+Item Level: 75
+--------
+{ Prefix Modifier "Annealed" (Tier: 4) - Damage, Physical, Attack }
+Adds 27(19-29) to 42(33-49) Physical Damage
+{ Prefix Modifier "Wicked" (Tier: 6) - Damage, Physical, Attack }
+83(65-84)% increased Physical Damage
+{ Prefix Modifier "Scorching" (Tier: 5) - Damage, Elemental, Fire, Attack }
+Adds 42(39-53) to 69(59-80) Fire Damage
+{ Suffix Modifier "of the Gladiator" (Tier: 2) }
+Causes 67(61-70)% increased Stun Buildup
+{ Suffix Modifier "of the Desperate" (Tier: 1) - Mana, Physical, Attack }
+Leeches 8.14(8-8.9)% of Physical Damage as Mana
+{ Suffix Modifier "of Osmosis" (Tier: 7) - Mana }
+Gain 5(4-5) Mana per enemy killed
+

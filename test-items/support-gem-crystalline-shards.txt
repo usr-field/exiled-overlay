@@ -1,0 +1,17 @@
+Item Class: Support Gems
+Rarity: Gem
+Crystalline Shards
+--------
+Support
+Category: Crystalline Shards
+Cost Multiplier: 120%
+--------
+Support Requirements: +5 Int
+--------
+Supports Skills which create Ice Crystals. Damaging Explosions caused by Ice Crystals from Supported Skills will Impale Enemies.
+--------
+Supported Skills cannot Extract Impale
+Ice Crystals created by Supported Skills can Impale with Cold Damage as though it was Physical
+Ice Crystals created by Supported Skills have 100% chance to Impale
+--------
+Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.

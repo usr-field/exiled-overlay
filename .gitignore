@@ -1,0 +1,4 @@
+/target
+
+# Loot filters are each user's own and never ship with the overlay.
+*.filter

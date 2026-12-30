@@ -1,0 +1,11 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Perfect Essence of Command
+--------
+Stack Size: 2/10
+--------
+Removes a random modifier and augments a Rare item with a new guaranteed modifier
+Sceptre: Aura Skills have (15-20)% increased Magnitudes
+--------
+Right click this item then left click a Rare item to apply it.
+Shift click to unstack.

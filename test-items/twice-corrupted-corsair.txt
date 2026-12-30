@@ -1,0 +1,37 @@
+Item Class: Body Armours
+Rarity: Rare
+Victory Cloak
+Corsair Coat
+--------
+Quality: +20% (augmented)
+Evasion Rating: 1658 (augmented)
+--------
+Requires: Level 80, 121 Dex
+--------
+Sockets: S S S S
+--------
+Item Level: 81
+--------
+{ Corruption Enhancement - Chaos, Resistance }
++13(13-19)% to Chaos Resistance
+--------
+72% increased Armour, Evasion and Energy Shield (rune)
+--------
+{ Implicit Modifier - Speed }
+5% increased Movement Speed
+--------
+{ Prefix Modifier "Vigorous" (Tier: 3) - Life }
++176(175-189) to maximum Life
+{ Prefix Modifier "Adroit" (Tier: 3) - Evasion }
++223(208-234) to Evasion Rating
+{ Prefix Modifier "Ibex's" (Tier: 2) - Life, Evasion }
+33(33-38)% increased Evasion Rating
++39(33-41) to maximum Life
+{ Suffix Modifier "of Immortality" (Tier: 2) - Life }
+29.8(29.1-33) Life Regeneration per second
+{ Suffix Modifier "of the Cure" (Tier: 3) - Chaos, Ailment }
+50(50-46)% reduced Poison Duration on you
+{ Suffix Modifier "of the Tempest" (Tier: 4) - Elemental, Lightning, Resistance }
++29(26-30)% to Lightning Resistance
+--------
+Twice Corrupted

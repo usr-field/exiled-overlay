@@ -1,0 +1,27 @@
+Item Class: Crossbows
+Rarity: Rare
+Rage Core
+Trarthan Cannon
+--------
+Physical Damage: 89-186 (augmented)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.40
+--------
+Requires: Level 65, 114 (unmet) Str, 63 Dex
+--------
+Item Level: 80
+--------
+{ Implicit Modifier }
+Cannot load or fire Ammunition - Unscalable Value
+--------
+{ Prefix Modifier "Razor-sharp" (Tier: 3) - Damage, Physical, Attack }
+Adds 31(23-35) to 52(39-59) Physical Damage
+{ Suffix Modifier "of Ferocity" (Tier: 2) - Damage, Attack, Critical }
++20(20-22)% to Critical Damage Bonus
+{ Suffix Modifier "of the Titan" (Tier: 1) - Attribute }
++31(31-33) to Strength
+{ Suffix Modifier "of Devouring" (Tier: 2) - Mana }
+Gain 35(28-35) Mana per enemy killed
+--------
+Note: ~b/o 1 regal
+

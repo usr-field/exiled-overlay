@@ -1,0 +1,17 @@
+Item Class: Jewels
+Rarity: Rare
+Ghoul Spark
+Diamond
+--------
+Item Level: 62
+--------
+{ Prefix Modifier "Overgrown" (Tier: 1) - Damage }
+9(5-15)% increased Damage with Plant Skills
+{ Prefix Modifier "Sharpened" (Tier: 1) - Damage, Physical }
+15(5-15)% increased Global Physical Damage
+{ Suffix Modifier "of Stunning" (Tier: 1) }
+16(10-20)% increased Stun Buildup
+{ Suffix Modifier "of Targeting" (Tier: 1) - Speed }
+Mark Skills have 5(5-15)% increased Use Speed
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

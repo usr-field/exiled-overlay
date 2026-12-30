@@ -1,0 +1,15 @@
+Item Class: Jewels
+Rarity: Rare
+Dragon Delirium
+Emerald
+--------
+Item Level: 82
+--------
+{ Prefix Modifier "Evasive" (Tier: 1) - Evasion }
+13(10-20)% increased Evasion Rating
+{ Prefix Modifier "Surging" (Tier: 1) - Damage, Elemental, Lightning }
+Damage Penetrates 10(5-10)% Lightning Resistance
+{ Suffix Modifier "of Dazing" (Tier: 1) }
+8(5-10)% chance to Daze on Hit
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

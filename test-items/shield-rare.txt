@@ -1,0 +1,28 @@
+Item Class: Shields
+Rarity: Rare
+Brimstone Barrier
+Intricate Crest Shield
+--------
+Block chance: 25%
+Armour: 248 (augmented)
+Energy Shield: 68 (augmented)
+--------
+Requires: Level 65, 50 Str, 50 Int
+--------
+Item Level: 79
+--------
+Grants Skill: Raise Shield
+--------
+{ Prefix Modifier "Robust" (Tier: 6) - Life }
++77(70-84) to maximum Life
+{ Prefix Modifier "Barbed" (Tier: 5) - Damage, Physical }
+16(11-16) to 19(17-23) Physical Thorns damage
+{ Prefix Modifier "Saintly" (Tier: 1) - Armour, Energy Shield }
++136(128-149) to Armour
++37(37-42) to maximum Energy Shield
+{ Suffix Modifier "of Stone Skin" (Tier: 8) }
++46(30-49) to Stun Threshold
+{ Suffix Modifier "of the Cloud" (Tier: 8) - Elemental, Lightning, Resistance }
++6(6-10)% to Lightning Resistance
+{ Suffix Modifier "of the Ice" (Tier: 2) - Elemental, Cold, Resistance }
++39(36-40)% to Cold Resistance

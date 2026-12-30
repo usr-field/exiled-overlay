@@ -1,0 +1,28 @@
+Item Class: Helmets
+Rarity: Rare
+Empyrean Corona
+Sandsworn Tiara
+--------
+Quality: +20% (augmented)
+Energy Shield: 173 (augmented)
+--------
+Requires: Level 54, 77 Int
+--------
+Sockets: S 
+--------
+Item Level: 60
+--------
++18% to Cold Resistance (rune)
+--------
+{ Prefix Modifier "Dazzling" (Tier: 1) - Energy Shield }
++66(61-73) to maximum Energy Shield
+{ Prefix Modifier "Sanguine" (Tier: 8) - Life }
++37(30-39) to maximum Life
+{ Crafted Prefix Modifier "Opalescent" (Tier: 4) - Mana }
++89(80-89) to maximum Mana
+{ Suffix Modifier "of the Augur" (Tier: 6) - Attribute }
++20(17-20) to Intelligence
+{ Suffix Modifier "of the Maelstrom" (Tier: 3) - Elemental, Lightning, Resistance }
++35(31-35)% to Lightning Resistance
+{ Suffix Modifier "of the Kiln" (Tier: 5) - Elemental, Fire, Resistance }
++25(21-25)% to Fire Resistance

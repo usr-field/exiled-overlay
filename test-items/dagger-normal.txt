@@ -1,0 +1,9 @@
+Item Class: Daggers
+Rarity: Normal
+Glass Shank
+--------
+Physical Damage: 4-7
+Critical Hit Chance: 15.00%
+Attacks per Second: 1.85
+--------
+Item Level: 1

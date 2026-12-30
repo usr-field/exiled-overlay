@@ -1,0 +1,16 @@
+Item Class: Augment
+Rarity: Currency
+Stoat Idol
+--------
+Stack Size: 3/10
+Idol
+Limited to: 1
+--------
+Requires: Level 50
+--------
+Body Armours: 5% of Damage taken bypasses Energy Shield
+Sceptres: Companions have 25% increased maximum Life
+--------
+Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.
+Shift click to unstack.
+

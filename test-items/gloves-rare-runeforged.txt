@@ -1,0 +1,29 @@
+Item Class: Gloves
+Rarity: Rare
+Plague Clutches
+Runeforged Pauascale Gloves
+--------
+Quality: +20% (augmented)
+Energy Shield: 147 (augmented)
+Runic Ward: 31 (augmented)
+--------
+Requires: Level 45, 56 Int
+--------
+Sockets: S 
+--------
+Item Level: 50
+--------
++18% to Lightning Resistance (rune)
+--------
+{ Prefix Modifier "Resolute" (Tier: 5) - Energy Shield }
+53(43-55)% increased Energy Shield
+{ Prefix Modifier "Pulsing" (Tier: 2) - Energy Shield }
++46(42-47) to maximum Energy Shield
+{ Prefix Modifier "Stalwart" (Tier: 6) - Life }
++47(40-59) to maximum Life
+{ Suffix Modifier "of the Augur" (Tier: 5) - Attribute }
++19(17-20) to Intelligence
+{ Suffix Modifier "of the Panther" (Tier: 5) - Attribute }
++22(21-24) to Dexterity
+{ Suffix Modifier "of the Remora" (Tier: 3) - Life, Physical, Attack }
+Leech 7.65(7-7.9)% of Physical Attack Damage as Life

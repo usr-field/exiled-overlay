@@ -1,0 +1,24 @@
+Item Class: Traps
+Rarity: Rare
+Cataclysm Equipment
+Basket Trap
+--------
+Physical Damage: 12-20 (augmented)
+Lightning Damage: 1-8 (lightning)
+Critical Hit Chance: 10.00%
+Attacks per Second: 1.80
+--------
+Sockets: S 
+--------
+Item Level: 5
+--------
+Grants Skill: Shrapnel Trap
+--------
+{ Prefix Modifier "Humming" (Tier: 10) - Damage, Elemental, Lightning, Attack }
+Adds 1 to 8(6-10) Lightning Damage
+{ Prefix Modifier "Glinting" (Tier: 9) - Damage, Physical, Attack }
+Adds 2(2-3) to 5(5-7) Physical Damage
+{ Prefix Modifier "Heavy" (Tier: 8) - Damage, Physical, Attack }
+45(40-49)% increased Physical Damage
+{ Suffix Modifier "of the Pupil" (Tier: 8) - Attribute }
++5(5-8) to Intelligence

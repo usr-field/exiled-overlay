@@ -1,0 +1,23 @@
+Item Class: Skill Gems
+Rarity: Gem
+Whirling Assault
+--------
+Attack, AoE, Melee, Strike
+Level: 13
+Cost: 71 Mana
+Attack Speed: 85% of base
+Attack Damage: 100%
+--------
+Requires: Level 52, 51 Dex, 51 Int
+Requires: Quarterstaff
+--------
+Sockets: G G 
+--------
+Advance while hitting enemies around you with a series of spinning Strikes.
+--------
++1 second to Total Attack Time
++1.4 metres to Melee Strike Range
+13% more Area of Effect
+--------
+Skills can be managed in the Skills Panel.
+

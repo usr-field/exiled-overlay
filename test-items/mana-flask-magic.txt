@@ -1,0 +1,18 @@
+Item Class: Mana Flasks
+Rarity: Magic
+Persistent Ultimate Mana Flask of the Sylvan
+--------
+Recovers 310 Mana over 3 Seconds
+Consumes 10 of 75 Charges on use
+Currently has 0 Charges
+--------
+Requires: Level 60
+--------
+Item Level: 61
+--------
+{ Prefix Modifier "Persistent" (Tier: 3) }
+72(71-80)% more Recovery if used while on Low Mana
+{ Suffix Modifier "of the Sylvan" (Tier: 1) }
+Gains 0.25 Charges per Second
+--------
+Right click to drink. Can only hold charges while in belt. Refill at Wells or by killing monsters.

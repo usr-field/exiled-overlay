@@ -1,0 +1,14 @@
+Item Class: Amulets
+Rarity: Normal
+Lament Amulet
+--------
+Requires: Level 42
+--------
+Item Level: 79
+--------
+{ Implicit Modifier }
+-1 Prefix Modifier allowed
+--------
+Grants Skill: Level 17 Defiance Banner
+--------
+We search for the memories missing...

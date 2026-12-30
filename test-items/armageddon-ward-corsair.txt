@@ -1,0 +1,35 @@
+Item Class: Body Armours
+Rarity: Rare
+Armageddon Ward
+Corsair Coat
+--------
+Quality: +20% (augmented)
+Evasion Rating: 2385 (augmented)
+--------
+Requires: Level 80, 121 Dex
+--------
+Sockets: S S S 
+--------
+Item Level: 84
+--------
+60% increased Armour, Evasion and Energy Shield (rune)
+--------
+{ Implicit Modifier - Speed }
+5% increased Movement Speed
+--------
+{ Prefix Modifier "Antelope's" (Tier: 1) - Evasion }
++90(71-90) to Evasion Rating
+39(39-42)% increased Evasion Rating
+{ Prefix Modifier "Mirage's" (Tier: 2) - Evasion }
+92(92-100)% increased Evasion Rating
+{ Prefix Modifier "Phased" (Tier: 6) - Evasion }
++142(117-146) to Evasion Rating
+{ Suffix Modifier "of Immortality" (Tier: 2) - Life }
+31.6(29.1-33) Life Regeneration per second
+{ Suffix Modifier "of Magma" (Tier: 2) - Elemental, Fire, Resistance }
++38(36-40)% to Fire Resistance
+{ Suffix Modifier "of Warping" (Tier: 1) - Evasion }
+Gain Deflection Rating equal to 26(24-26)% of Evasion Rating
+--------
+Corrupted
+

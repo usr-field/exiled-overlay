@@ -1,0 +1,11 @@
+Item Class: Omen
+Rarity: Currency
+Omen of Dextral Necromancy
+--------
+Stack Size: 27/10
+--------
+While this item is active in your inventory your next
+Desecration attempt will add only suffix modifiers
+--------
+Right click this item in your inventory to set it to be active. This item is consumed when triggered.
+Shift click to unstack.

@@ -1,0 +1,31 @@
+Item Class: Body Armours
+Rarity: Rare
+Brimstone Shelter
+Flowing Raiment
+--------
+Quality: +20% (augmented)
+Energy Shield: 680 (augmented)
+--------
+Requires: Level 70, 84 (augmented) Int
+--------
+Sockets: S S 
+--------
+Item Level: 80
+--------
+36% increased Armour, Evasion and Energy Shield (rune)
+--------
+{ Implicit Modifier - Mana }
+44(40-50)% increased Mana Regeneration Rate
+--------
+{ Prefix Modifier "Incandescent" (Tier: 2) - Energy Shield }
++86(81-90) to maximum Energy Shield
+{ Prefix Modifier "Unfaltering" (Tier: 1) - Energy Shield }
+101(101-110)% increased Energy Shield
+{ Desecrated Prefix Modifier "Viscountess'" (Tier: 6) }
++42(38-42) to Spirit
+{ Suffix Modifier "of Resurgence" (Tier: 3) - Life }
+25.2(23.1-29) Life Regeneration per second
+{ Suffix Modifier "of the Skilled" (Tier: 2) }
+30% reduced Attribute Requirements
+{ Suffix Modifier "of the Sage" (Tier: 3) - Attribute }
++27(25-27) to Intelligence

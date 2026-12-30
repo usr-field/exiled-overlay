@@ -1,0 +1,25 @@
+Item Class: Sceptres
+Rarity: Rare
+You cannot use this item. Its stats will be ignored
+--------
+Entropy Ram
+Clasped Sceptre
+--------
+Spirit: 124 (augmented)
+--------
+Requires: Level 36, 65 Int
+--------
+Item Level: 43
+--------
+Grants Skill: Level 11 Heart of Ice
+--------
+{ Prefix Modifier "Frosted" (Tier: 9) - Damage, Elemental, Cold, Attack }
+Allies in your Presence deal 1(1-2) to 4(3-4) added Attack Cold Damage
+{ Prefix Modifier "Minister's" (Tier: 4) }
+24(23-26)% increased Spirit
++30(29-33) to maximum Mana
+{ Suffix Modifier "of the Hearth" (Tier: 1) - Mana }
+20(18-22)% increased Mana Regeneration Rate
+15% increased Light Radius
+{ Suffix Modifier "of Ire" (Tier: 6) - Damage, Critical }
+Allies in your Presence have 11(10-14)% increased Critical Damage Bonus

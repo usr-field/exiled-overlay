@@ -1,0 +1,25 @@
+Rarity: Gem
+Blasphemy
+--------
+Buff, Persistent, AoE, Aura, Meta
+Level: 18
+Quality: +20% (augmented)
+--------
+Requires: Level 78, 137 Int
+--------
+Sockets: G G G G G 
+--------
+Turn socketed Curse skills into vile Auras, applying their effects to all nearby enemies.
+--------
+Buff
+--------
+Socketed Curse Skills apply in an Aura around you
+10% increased Reservation Efficiency
+Reserves 60 Spirit per socketed Curse
+--------
+Curses
+--------
+Supported Curses have 42% less Magnitudes
+Socketed Skills have +1 metres to base radius
+--------
+Place one or more Skill Gems into this Meta Gem's sockets in the Skills Panel. The socketed Skills will be incorporated into the Meta Gem's effect.

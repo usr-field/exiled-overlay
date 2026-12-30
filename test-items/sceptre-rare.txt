@@ -1,0 +1,25 @@
+Item Class: Sceptres
+Rarity: Rare
+Skull Breaker
+Shrine Sceptre
+--------
+Spirit: 100
+--------
+Requires: Level 52, 17 Str, 38 Int
+--------
+Item Level: 78
+--------
+Grants Skill: Level 19 Purity of Lightning
+--------
+{ Prefix Modifier "Discharging" (Tier: 2) - Damage, Elemental, Lightning, Attack }
+Allies in your Presence deal 1(1-3) to 49(48-59) added Attack Lightning Damage
+{ Prefix Modifier "Flaming" (Tier: 5) - Damage, Elemental, Fire, Attack }
+Allies in your Presence deal 13(12-13) to 20(18-20) added Attack Fire Damage
+{ Prefix Modifier "Instigative" (Tier: 6) - Damage }
+Allies in your Presence deal 48(45-54)% increased Damage
+{ Suffix Modifier "of the Mentor" (Tier: 6) - Life, Minion }
+Minions have 21(21-25)% increased maximum Life
+{ Suffix Modifier "of the Starfish" (Tier: 7) - Life }
+Allies in your Presence Regenerate 4.7(4.1-6) Life per second
+{ Suffix Modifier "of Outreach" (Tier: 3) - Aura }
+50(46-55)% increased Presence Area of Effect

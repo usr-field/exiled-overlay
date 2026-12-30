@@ -1,0 +1,24 @@
+Item Class: Skill Gems
+Rarity: Gem
+Mana Tempest
+--------
+Spell, Buff, Lightning, Storm
+Level: 18
+Cost: 1% Mana per second
+Cooldown Time: 1.00s
+Cast Time: 0.60s
+--------
+Requires: Level 78, 137 Int
+--------
+Sockets: G G G G 
+--------
+Create a storm of arcane energies that Empowers your Mana-costing Spells while you remain inside it. Maintaining the storm constantly drains your Mana, and spending more causes it to drain faster. The storm will dissipate when you exit it or run out of Mana.
+--------
+Cooldown does not recover during Buff effect
+Effects of Mana Tempest linger for 2.0 seconds after leaving the Tempest
+Empowered Spells Gain 74% of damage as Lightning Damage
+Empowered Spells Split to 2 additional targets
+30% of Mana and Life spent while in the storm is
+added to this Skill's Mana Cost per Second
+--------
+Skills can be managed in the Skills Panel.

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Exiled Overlay tray icon (one colour, follows the tray): a magnifier
+       with a rising price line ending in a coin. 2026-11-22.
+       Drawn for this project; no game art. -->
+  <g fill="none" stroke="#bebebe" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="10" cy="10" r="6.75" stroke-width="2.1"/>
+    <path d="M15 15 L20.6 20.6" stroke-width="2.9"/>
+    <path d="M6.3 12.4 L8.7 10.1 L10.6 11.3 L12.9 8.4" stroke-width="1.6"/>
+  </g>
+  <circle cx="13.1" cy="8.2" r="1.55" fill="#bebebe"/>
+</svg>

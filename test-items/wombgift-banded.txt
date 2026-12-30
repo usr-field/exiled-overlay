@@ -1,0 +1,10 @@
+Item Class: Wombgifts
+Rarity: Currency
+Banded Wombgift
+--------
+Item Level: 80
+Requires 909 Hiveblood
+--------
+Can grow into a Belt on the Genesis Tree
+--------
+Place this item into the belt womb on the Genesis Tree. Right click to retrieve from the Genesis Tree.

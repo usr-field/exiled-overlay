@@ -1,0 +1,21 @@
+Item Class: Gloves
+Rarity: Rare
+Phoenix Talons
+Barbed Bracers
+--------
+Evasion Rating: 269 (augmented)
+--------
+Requires: Level 75, 94 (unmet) Dex
+--------
+Item Level: 76
+--------
+{ Prefix Modifier "Polished" (Tier: 7) - Damage, Physical, Attack }
+Adds 3(2-4) to 7(5-8) Physical Damage to Attacks
+{ Prefix Modifier "Ranger's" (Tier: 2) - Attack }
++350(347-450) to Accuracy Rating
+{ Prefix Modifier "Blurred" (Tier: 3) - Evasion }
++106(88-116) to Evasion Rating
+{ Suffix Modifier "of Triumph" (Tier: 6) - Life }
+Gain 12(10-18) Life per enemy killed
+{ Suffix Modifier "of the Kiln" (Tier: 5) - Elemental, Fire, Resistance }
++24(21-25)% to Fire Resistance

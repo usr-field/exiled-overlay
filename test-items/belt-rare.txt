@@ -1,0 +1,22 @@
+Item Class: Belts
+Rarity: Rare
+Armageddon Thread
+Rawhide Belt
+--------
+Requires: Level 20
+--------
+Item Level: 33
+--------
+{ Implicit Modifier - Life }
+21(20-30)% increased Life Recovery from Flasks
+{ Implicit Modifier - Charm }
+Has 1(1-2) Charm Slot
+--------
+{ Prefix Modifier "Lacquered" (Tier: 10) - Armour }
++17(12-22) to Armour
+{ Suffix Modifier "of Iron Skin" (Tier: 7) }
++57(50-72) to Stun Threshold
+{ Suffix Modifier "of the Storm" (Tier: 6) - Elemental, Lightning, Resistance }
++20(16-20)% to Lightning Resistance
+{ Suffix Modifier "of the Whelpling" (Tier: 8) - Elemental, Fire, Resistance }
++10(6-10)% to Fire Resistance

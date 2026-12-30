@@ -1,0 +1,14 @@
+Item Class: Augment
+Rarity: Currency
+Idol of Maxarius
+--------
+Stack Size: 1/10
+Idol
+Limited to: 1
+--------
+Requires: Level 50
+--------
+Body Armours: +1 Charm Slot
+Sceptres: Flasks gain 0.2 charges per Second
+--------
+Place into an empty Augment Socket in a Body Armour or Sceptre to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.

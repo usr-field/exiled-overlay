@@ -1,0 +1,31 @@
+Item Class: Support Gems
+Rarity: Gem
+Accelerated Growth II
+--------
+Support, Spell, AoE, Trigger, Plant
+Category: Accelerated Growth
+--------
+Support Requirements: +5 Int
+--------
+Supports Plant Skills, causing them to Trigger an explosion after they have been Overgrown, Blinding enemies Hit.
+--------
+Support
+--------
+Triggers Accelerated Growth on Overgrowing Plants created by Supported Skills
+--------
+Accelerated Growth
+--------
+Level: 1
+This Skill will copy the Level of the Gem it is Socketed in
+Cost: 0 Mana
+Cast Time: Instant
+Critical Hit Chance: 10.00%
+--------
+Spawn a verdant flower that grows and explodes.
+--------
+Deals 4 to 6 Physical Damage
+Blind enemies on Hit
+Explosion radius is 1.8 metres
+Explosion occurs after 1.2 seconds
+--------
+Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.

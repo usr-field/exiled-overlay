@@ -1,0 +1,16 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Ancient Liquid Envy
+--------
+Stack Size: 8/10
+--------
+Removes a random modifer and Augments a Rare Time-Lost Jewel with a
+new guaranteed Crafted modifier
+
+
+Sapphire: Small Passive Skills in Radius also grant (1-2)% increased Spell Damage
+Ruby: Notable Passive Skills in Radius also grant (2-3)% of Skill Mana Costs Converted to Life Costs
+Emerald: Notable Passive Skills in Radius also grant (1-3)% increased Cooldown Recovery Rate
+--------
+Right click this item then left click a Rare Time-Lost Jewel to apply it.
+Shift click to unstack.

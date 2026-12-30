@@ -1,0 +1,15 @@
+Item Class: Augment
+Rarity: Currency
+Greater Mind Rune
+--------
+Stack Size: 57/10
+Rune
+--------
+Requires: Level 30
+--------
+Martial Weapon: Leeches 4% of Physical Damage as Mana
+Wand or Staff: +75 to maximum Mana
+Armour: +40 to maximum Mana
+--------
+Place into an empty Augment Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.
+Shift click to unstack.

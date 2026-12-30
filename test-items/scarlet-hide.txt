@@ -1,0 +1,12 @@
+Item Class: Stackable Currency
+Rarity: Currency
+Scarlet Hide
+--------
+Stack Size: 6/20
+Maximum Item Level: 64
+--------
+Applies a Forgemark in place of a modifier of your choice
+on an Armour or Belt
+--------
+Right click this item then left click an armour or belt to apply it.
+Shift click to unstack.

@@ -1,0 +1,27 @@
+Item Class: One Hand Maces
+Rarity: Rare
+Maelström Ruin
+Flanged Mace
+--------
+Physical Damage: 82-124 (augmented)
+Critical Hit Chance: 5.00%
+Attacks per Second: 1.55
+--------
+Requires: Level 67, 134 (unmet) Str
+--------
+Item Level: 75
+--------
+{ Prefix Modifier "Squire's" (Tier: 8) - Damage, Physical, Attack }
+19(15-19)% increased Physical Damage
++19(16-20) to Accuracy Rating
+{ Prefix Modifier "Reliable" (Tier: 8) - Attack }
++47(33-60) to Accuracy Rating
+{ Prefix Modifier "Tempered" (Tier: 2) - Damage, Physical, Attack }
+Adds 24(21-31) to 37(36-53) Physical Damage
+{ Suffix Modifier "of Valour" (Tier: 3) - Life }
+Gain 52(41-53) Life per enemy killed
+{ Suffix Modifier "of the Boxer" (Tier: 4) }
+Causes 41(41-50)% increased Stun Buildup
+{ Suffix Modifier "of the Concussion" (Tier: 1) }
+28(27-30)% increased Stun Duration
+

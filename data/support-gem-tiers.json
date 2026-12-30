@@ -1,0 +1,2234 @@
+{
+ "Abiding Hex": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Accelerated Growth": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Accelerated Growth II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Acrimony": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Adhesive Grenades I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Adhesive Grenades II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Admixture": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Advancing Storm": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Aftershock I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Aftershock II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Ahn's Citadel": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Ailith's Chimes": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Alignment I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Alignment II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Alignment III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Amanamu's Tithe": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Ambrosia": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Ambrosia II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Ambush": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Ammo Conservation I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Ammo Conservation II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Ammo Conservation III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Ancestral Call I": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Ancestral Call II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Arakaali's Lust": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Arbiter's Ignition": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Arbiter's Reach": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Arcane Surge": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Arjun's Medal": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Armour Break I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Armour Break II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Armour Break III": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Armour Demolisher I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Armour Demolisher II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Armour Explosion": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Astral Projection": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Atalui's Bloodletting": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Atziri's Allure": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Atziri's Call": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Atziri's Communion": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Atziri's Impatience": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Auto Reload": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Barbs I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Barbs II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Barbs III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Battershout": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Behead I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Behead II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Bhatair's Vengeance": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Bidding I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Bidding II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Bidding III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Biting Frost I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Biting Frost II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Blazing Critical": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Bleed I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Bleed II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Bleed III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Bleed IV": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Blind I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Blind II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Blindside": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Bloodlust": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Bone Shrapnel": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Boundless Energy I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Boundless Energy II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Bounty I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Bounty II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Brambleslam": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Branching Fissures I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Branching Fissures II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Breachlord's Amalgam": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Breachlord's Rift": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Brink I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Brink II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Brittle Armour": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Brutality I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Brutality II": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Brutality III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Brutus' Brain": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Burgeon I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Burgeon II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Burning Inscription": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Bursting Plague": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Cadence": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Caltrops": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Cannibalism I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Cannibalism II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Catalysing Elements": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Catha's Brilliance": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Catharsis": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Chain I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Chain II": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Chain III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Chaos Attunement": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Chaos Mastery": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Chaotic Freeze": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Charge Profusion I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Charge Profusion II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Charged Mark": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Charged Shots I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Charged Shots II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Cirel's Cultivation": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Clarity I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Clarity II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Clash": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Close Combat I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Close Combat II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Cold Attunement": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Cold Exposure": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Cold Mastery": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Cold Penetration": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Combo Finisher I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Combo Finisher II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Commandment": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Commiserate": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Compressed Duration I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Compressed Duration II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Concentrated Area": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Concoct I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Concoct II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Concussive Runes": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Concussive Spells": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Considered Casting": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Controlled Destruction": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Controlled Hazard": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Cool Headed": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Cooldown Recovery I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Cooldown Recovery II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Corpse Conservation": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Corrosion": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Corrupting Cry I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Corrupting Cry II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Coursing Current": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Crackling Barrier": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Crater": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Crazed Minions": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Creeping Chill": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Crescendo I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Crescendo II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Crescendo III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Crystalline Shards": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Culling Strike I": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Culling Strike II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Culmination I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Culmination II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Cursed Ground": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Danse Macabre": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Daresso's Passion": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Dauntless": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Deadly Herald": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Deadly Poison I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Deadly Poison II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Deadly Resolve": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Deathmarch": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Decaying Hex": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Deep Cuts I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Deep Cuts II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Deep Freeze": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Defy I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Defy II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Delayed Gratification": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Delayed Reaction": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Deliberation": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Derange": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Dialla's Desire": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Direstrike I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Direstrike II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Doedre's Undoing": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Dominus' Grasp": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Double Barrel I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Double Barrel II": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Double Barrel III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Drain Ailments": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Dreamer's Knell": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Durability": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Echoing Cry": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Efficiency I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Efficiency II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Einhar's Beastrite": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Electrocute": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Electromagnetism": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Elemental Armament I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Elemental Armament II": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Elemental Armament III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Elemental Army": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Elemental Discharge": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Elemental Focus": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Embitter": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Empowered Sparks I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Empowered Sparks II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Encroaching Ground": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Enduring Impact I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Enduring Impact II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Energy Capacitor": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Energy Retention": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Enraged Warcry I": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Enraged Warcry II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Eonyr's Thunder": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Escalating Poison": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Esh's Prowess": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Esh's Radiance": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Essence Harvest": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Eternal Flame I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Eternal Flame II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Eternal Flame III": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Eternal Mark": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Excise": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Execrate": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Execute I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Execute II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Execute III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Expand": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Expanse": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Exploit Weakness": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Exposing Cry": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Extraction": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Fan The Flames": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Fan The Flames II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Feeding Frenzy I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Feeding Frenzy II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Ferocity": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Fiery Death": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Fire Attunement": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Fire Exposure": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Fire Mastery": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Fire Penetration I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Fire Penetration II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Fist Of Kalguur": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Fist of War I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Fist of War II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Fist of War III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Flamepierce": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Fluke": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Focused Curse": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Font of Blood": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Font of Mana": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Fork": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Fortress I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Fortress II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Freeze": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Freezefork": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Frenzied Riposte": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Fresh Clip I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Fresh Clip II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Frost Nexus": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Frostfire": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Frozen Spite": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Gambleshot": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Garukhan's Resolve": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Glacier": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Gorge": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Guatelitzi's Ablation": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Haemocrystals": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Hardy Totems I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Hardy Totems II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Harmonic Remnants I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Harmonic Remnants II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Hayoxi's Fulmination": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Healing Runes": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Heavy Swing": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Heft": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Heightened Accuracy I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Heightened Accuracy II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Heightened Charges": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Heightened Curse": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Helbrym's Hide": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Her Declaration": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Herbalism I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Herbalism II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Hex Bloom": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Hit and Run": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Holy Descent": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Hourglass": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Hulking Minions": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Ice Bite I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Ice Bite II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Icicle": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Ignite I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Ignite II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Ignite III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Immolate": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Impact Shockwave": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Impale": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Impending Doom": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Incision": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Inexorable Critical I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Inexorable Critical II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Infernal Legion I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Infernal Legion II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Infernal Legion III": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Inhibitor": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Innervate": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Intense Agony": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Ixchel's Torment": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Jagged Ground I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Jagged Ground II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Kalisa's Crescendo": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Kaom's Madness": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Khatal's Rejuvenation": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Knockback": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Kulemak's Dominion": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Kurgal's Leash": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Last Gasp": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Lasting Shock": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Life Bounty": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Life Drain": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Life Leech I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Life Leech II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Life Leech III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Lifetap": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Lightning Attunement": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Lightning Exposure": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Lightning Mastery": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Lightning Penetration": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Living Lightning": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Living Lightning II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Lockdown": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Long Fuse I": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Long Fuse II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Longshot I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Longshot II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Loyalty": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Magnified Area I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Magnified Area II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Maim": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Malady": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Mana Bounty": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Mana Flare": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Mana Leech": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Mark for Death": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Mark for Death II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Mark of Siphoning": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Mark of Siphoning II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Meat Shield I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Meat Shield II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Medved's Felling": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Minion Instability": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Minion Mastery": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Minion Pact I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Minion Pact II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Minion Splash I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Minion Splash II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Mobility": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Momentum": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Morgana's Tempest": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Multishot I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Multishot II": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Murderous Intent": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Muster": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Mysticism I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Mysticism II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Mórrigan's Insight": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Neural Overload": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Nimble Reload": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Nova Projectiles I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Nova Projectiles II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Oisín's Oath": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Olroth's Conviction": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Olroth's Hubris": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Opening Move": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Overabundance I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Overabundance II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Overabundance III": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Overcharge": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Overextend": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Overreach": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Paquate's Pact": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Payload": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Perfected Endurance": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Perfection": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Perpetual Charge": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Persistent Ground I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Persistent Ground II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Persistent Ground III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Physical Mastery": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Pierce I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Pierce II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Pierce III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Pin I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Pin II": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Pin III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Pinpoint Critical": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Poison I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Poison II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Poison III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Poison Spores": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Potent Exposure": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Practical Magic I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Practical Magic II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Practiced Combo": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Precision I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Precision II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Profanity I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Profanity II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Projectile Acceleration I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Projectile Acceleration II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Projectile Acceleration III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Projectile Deceleration I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Projectile Deceleration II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Prolonged Duration I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Prolonged Duration II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Prototype Seventeen": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Punch Through": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Pursuit I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Pursuit II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Pursuit III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Quill Burst": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Rage I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Rage II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Rage III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Rageforged I": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Rageforged II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Raging Cry": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Rakiata's Flow": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Rapid Attacks I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Rapid Attacks II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Rapid Attacks III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Rapid Casting I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Rapid Casting II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Rapid Casting III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Ratha's Assault": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Rearm I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Rearm II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Refraction I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Refraction II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Refraction III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Reinforced Totems I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Reinforced Totems II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Remnant Potency I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Remnant Potency II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Remnant Potency III": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Rending Apex": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Retaliate I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Retaliate II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Retreat I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Retreat II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Retreat III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Ricochet I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Ricochet II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Ricochet III": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Rigwald's Ferocity": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Rip": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Rising Tempest": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Ritualistic Curse": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Romira's Requital": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Runeforged Blades": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Runic Extraction": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Runic Infusion": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Rupture": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Rusted Spikes": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Sacrificial Lamb I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Sacrificial Lamb II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Sacrificial Offering": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Salvo": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Scouring Flame": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Searing Flame I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Searing Flame II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Second Wind I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Second Wind II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Second Wind III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Selfless Remnants": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Seraph's Heart": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Shock": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Shock Conduction": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Shock Conduction II": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Shock Siphon": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Shocking Leap": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Short Fuse I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Short Fuse II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Sione's Temper": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Skittering Stone I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Skittering Stone II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Slow Potency": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Soul Drain": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Spar": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Spectral Volley": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Spell Cascade": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Spell Echo": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Splinter Totem I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Splinter Totem II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Static Shocks": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Steadfast I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Steadfast II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Stoicism I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Stoicism II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Stomping Ground": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Stormchain": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Stormfire": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Streamlined Rounds": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Strong Hearted": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Stun I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Stun II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Stun III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Styrn's Ferocity": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Styrn's Mountain": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Supercritical": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Swift Affliction I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Swift Affliction II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Swift Affliction III": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Syzygy": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Tacati's Ire": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Tangmazu's Thurible": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Tasalio's Rhythm": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Tawhoa's Tending": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Tear": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Tecrod's Revenge": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Tectonic Slams": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Thornskin I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Thornskin II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Thrill of the Kill": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Thrill of the Kill II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Tireless": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Trickster's Shard": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Tul's Avalanche": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Tul's Stillness": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Uhtred's Augury": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Uhtred's Constellation": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Uhtred's Exodus": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Uhtred's Omen": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Uhtred's Rite": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Unleash": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Upheaval I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Upheaval II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Upwelling I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Upwelling II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Urgent Totems I": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Urgent Totems II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Urgent Totems III": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Uruk's Smelting": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Uul-Netol's Embrace": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Vanguard I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Vanguard II": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Varashta's Blessing": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Verglas": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Vilenta's Propulsion": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Vitality I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Vitality II": {
+  "tier": 4,
+  "lineage": false
+ },
+ "Volatility": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Volcanic Eruption": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Volt": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Vorana's Siege": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Vruun's Aftermath": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Vruun's Inevitability": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Warm Blooded": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Wildfire": {
+  "tier": 2,
+  "lineage": false
+ },
+ "Wildshards I": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Wildshards II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Window of Opportunity I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Window of Opportunity II": {
+  "tier": 5,
+  "lineage": false
+ },
+ "Withering Touch": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Xibaqua's Rending": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Xoph's Pyre": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Zarokh's Refrain": {
+  "tier": 1,
+  "lineage": true
+ },
+ "Zarokh's Revolt": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Zenith I": {
+  "tier": 1,
+  "lineage": false
+ },
+ "Zenith II": {
+  "tier": 3,
+  "lineage": false
+ },
+ "Zerphi's Infamy": {
+  "tier": 1,
+  "lineage": true
+ }
+}

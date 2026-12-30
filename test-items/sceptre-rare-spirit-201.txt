@@ -1,0 +1,32 @@
+Item Class: Sceptres
+Rarity: Rare
+Wrath Star
+Omen Sceptre
+--------
+Quality: +20% (augmented)
+Spirit: 201 (augmented)
+--------
+Requires: Level 59, 8 (augmented) Str, 17 (augmented) Int
+--------
+Sockets: S 
+--------
+Item Level: 84
+--------
+15% increased Spirit (rune)
+--------
+Grants Skill: Level 18 Malice
+--------
+{ Prefix Modifier "Chancellor's" (Tier: 1) }
+36(35-38)% increased Spirit
++44(42-45) to maximum Mana
+{ Prefix Modifier "Count's" (Tier: 4) }
+50(45-50)% increased Spirit
+{ Prefix Modifier "Gentian" (Tier: 4) - Mana }
++97(90-104) to maximum Mana
+{ Suffix Modifier "of the Titan" (Tier: 1) - Attribute }
++31(31-33) to Strength
+{ Suffix Modifier "of the Skilled" (Tier: 2) }
+30% reduced Attribute Requirements
+{ Suffix Modifier "of the Savant" (Tier: 2) - Attribute }
++29(28-30) to Intelligence
+

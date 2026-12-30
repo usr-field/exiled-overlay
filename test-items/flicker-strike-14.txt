@@ -1,0 +1,21 @@
+Item Class: Skill Gems
+Rarity: Gem
+Flicker Strike
+--------
+Attack, AoE, Melee, Strike
+Level: 14
+Cost: 52 Mana
+Attack Speed: 50% of base
+Attack Damage: 213%
+--------
+Requires: Level 58, 57 Dex, 57 Int
+Requires: Quarterstaff
+--------
+Sockets: G G G 
+--------
+Teleport to an enemy and Strike them. Consumes Power Charges to perform additional teleporting Strikes on nearby enemies.
+--------
+Teleports and Strikes 2 additional times per Power Charge, with 285% more Attack Speed
+You cannot gain Power Charges while using this Skill
+--------
+Skills can be managed in the Skills Panel.

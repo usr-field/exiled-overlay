@@ -1,0 +1,29 @@
+Item Class: Waystones
+Rarity: Rare
+Rotting Bind
+Waystone (Tier 15)
+--------
+Revives Available: 0 (augmented)
+Item Rarity: +13% (augmented)
+Pack Size: +14% (augmented)
+Monster Rarity: +41% (augmented)
+Monster Effectiveness: +13% (augmented)
+Waystone Drop Chance: +80% (augmented)
+--------
+Item Level: 82
+--------
+{ Prefix Modifier "Tough" (Tier: 1) }
+21(20-25)% more Monster Life
+{ Prefix Modifier "Puncturing" (Tier: 1) }
+Monsters have 18(15-20)% chance to inflict Bleeding on Hit
+{ Prefix Modifier "Venomous" (Tier: 1) }
+Monsters have 32(27-33)% chance to Poison on Hit
+{ Suffix Modifier "of Enduring" (Tier: 1) }
+Monsters are Armoured
+{ Suffix Modifier "Shocking" (Tier: 1) }
+Area has patches of Shocked Ground - Unscalable Value
+{ Suffix Modifier "of Buffering" (Tier: 1) }
+Monsters gain 21(12-25)% of maximum Life as Extra maximum Energy Shield
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
+

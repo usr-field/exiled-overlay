@@ -1,0 +1,19 @@
+Item Class: Waystones
+Rarity: Magic
+Destructive Waystone (Tier 6) of Fatigue
+--------
+Revives Available: 4 (augmented)
+Item Rarity: +12% (augmented)
+Pack Size: +9% (augmented)
+Waystone Drop Chance: +30% (augmented)
+--------
+Item Level: 73
+--------
+{ Prefix Modifier "Destructive" (Tier: 1) }
+Monsters have 150(140-180)% increased Critical Hit Chance
+Monsters have +20(16-20)% Critical Damage Bonus
+{ Suffix Modifier "of Fatigue" (Tier: 1) }
+Players have 23(25-20)% less Cooldown Recovery Rate
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
+

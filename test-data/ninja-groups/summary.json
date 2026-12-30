@@ -1,0 +1,230 @@
+{
+ "Currency": {
+  "lines": 50,
+  "named": 3,
+  "sample": [
+   "alch",
+   "Exalted Orb",
+   "ancient-infuser",
+   "Chaos Orb",
+   "Divine Orb",
+   "annul"
+  ]
+ },
+ "Fragments": {
+  "lines": 25,
+  "named": 3,
+  "sample": [
+   "azmeri-reliquary-key",
+   "breachlord-sac",
+   "call-of-the-shadows",
+   "ancient-crisis-fragment",
+   "cowardly-fate",
+   "deadly-fate"
+  ]
+ },
+ "Runes": {
+  "lines": 121,
+  "named": 3,
+  "sample": [
+   "adept-rune",
+   "aldurs-legacy",
+   "ancient-rune-of-control",
+   "ancient-rune-of-discovery",
+   "ancient-rune-of-dueling",
+   "ancient-rune-of-prowess"
+  ]
+ },
+ "Essences": {
+  "lines": 56,
+  "named": 3,
+  "sample": [
+   "essence-of-delirium",
+   "essence-of-the-breach",
+   "essence-of-the-infinite",
+   "greater-essence-of-alacrity",
+   "greater-essence-of-enhancement",
+   "greater-essence-of-flames"
+  ]
+ },
+ "SoulCores": {
+  "lines": 51,
+  "named": 3,
+  "sample": [
+   "atmohuas-soul-core-of-retreat",
+   "atziris-soul-core-of-alacrity",
+   "atziris-soul-core-of-vitality",
+   "atziris-soul-core-of-devotion",
+   "atziris-soul-core-of-inoculation",
+   "cholotls-soul-core-of-war"
+  ]
+ },
+ "Omens": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "UncutGems": {
+  "lines": 42,
+  "named": 3,
+  "sample": [
+   "uncut-skill-gem-12",
+   "uncut-skill-gem-14",
+   "uncut-skill-gem-15",
+   "uncut-skill-gem-17",
+   "uncut-skill-gem-19",
+   "uncut-skill-gem-5"
+  ]
+ },
+ "Expedition": {
+  "lines": 16,
+  "named": 3,
+  "sample": [
+   "blazing-flux",
+   "chilling-flux",
+   "crackling-flux",
+   "perfect-flux",
+   "thaumaturgic-flux-16",
+   "thaumaturgic-flux-17"
+  ]
+ },
+ "Breach": {
+  "lines": 28,
+  "named": 3,
+  "sample": [
+   "adaptive-catalyst",
+   "breach-splinter",
+   "breachstone",
+   "carapace-catalyst",
+   "eshs-catalyst",
+   "flesh-catalyst"
+  ]
+ },
+ "Ritual": {
+  "lines": 39,
+  "named": 3,
+  "sample": [
+   "an-audience-with-the-king",
+   "omen-of-abyssal-echoes",
+   "omen-of-answered-prayers",
+   "omen-of-chance",
+   "omen-of-chaotic-quantity",
+   "omen-of-dextral-annulment"
+  ]
+ },
+ "Delirium": {
+  "lines": 23,
+  "named": 3,
+  "sample": [
+   "ancient-concentrated-liquid-isolation",
+   "ancient-diluted-liquid-ire",
+   "ancient-liquid-disgust",
+   "ancient-liquid-paranoia",
+   "ancient-potent-liquid-contempt",
+   "ancient-potent-liquid-ferocity"
+  ]
+ },
+ "Abyss": {
+  "lines": 15,
+  "named": 3,
+  "sample": [
+   "altered-collarbone",
+   "amanamus-gaze",
+   "ancient-collarbone",
+   "ancient-rib",
+   "ancient-jawbone",
+   "gnawed-jawbone"
+  ]
+ },
+ "Idols": {
+  "lines": 33,
+  "named": 3,
+  "sample": [
+   "carved-majesty",
+   "carved-mischief",
+   "carved-tenacity",
+   "bear-idol",
+   "boar-idol",
+   "idol-of-alira"
+  ]
+ },
+ "Talismans": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "Catalysts": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "DistilledEmotions": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "Splinters": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "LineageSupportGems": {
+  "lines": 75,
+  "named": 3,
+  "sample": [
+   "ahns-citadel",
+   "ailiths-chimes",
+   "amanamus-tithe",
+   "arjuns-medal",
+   "atziris-impatience",
+   "breachlords-amalgam"
+  ]
+ },
+ "Waystones": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "Tablets": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "Relics": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "Socketables": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "Ultimatum": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "Verisium": {
+  "lines": 24,
+  "named": 3,
+  "sample": [
+   "adaptive-alloy",
+   "celestial-alloy",
+   "expansive-alloy",
+   "liquid-verisium",
+   "revered-starlit-ore",
+   "runic-alloy"
+  ]
+ },
+ "Liquid": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ },
+ "Ultimatums": {
+  "lines": 0,
+  "named": 0,
+  "sample": []
+ }
+}

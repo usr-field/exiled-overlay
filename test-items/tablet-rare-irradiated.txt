@@ -1,0 +1,21 @@
+Item Class: Tablet
+Rarity: Rare
+Godless Directive
+Irradiated Tablet
+--------
+Item Level: 81
+--------
+{ Implicit Modifier }
+Adds Irradiated to a Map
+10 uses remaining
+--------
+{ Prefix Modifier "Challenger's" (Tier: 1) }
+Monsters have 12(10-15)% increased Effectiveness
+{ Prefix Modifier "Bountiful" (Tier: 1) }
+27(25-35)% increased Gold found in Map
+{ Suffix Modifier "of Strongboxes" (Tier: 1) }
+Map has 80(70-100)% increased chance to contain Strongboxes
+{ Suffix Modifier "of the Summoning" (Tier: 1) }
+Map has 93(70-100)% increased chance to contain a Summoning Circle
+--------
+Can be used in a personal Map Device to add modifiers to a Map.

@@ -1,0 +1,17 @@
+Item Class: Rings
+Rarity: Rare
+Wrath Band
+Ruby Ring
+--------
+Requires: Level 52
+--------
+Item Level: 79
+--------
++22% to Fire Resistance (implicit)
+--------
+Adds 9 to 13 Physical Damage to Attacks
++82 to Evasion Rating
+Adds 1 to 28 Lightning damage to Attacks
+Leech 6.87% of Physical Attack Damage as Life
+5.4 Life Regeneration per second
++11% to all Elemental Resistances

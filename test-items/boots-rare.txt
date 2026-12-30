@@ -1,0 +1,30 @@
+Item Class: Boots
+Rarity: Rare
+Sorrow Track
+Runeforged Steelpoint Shoes
+--------
+Quality: +20% (augmented)
+Evasion Rating: 103 (augmented)
+Energy Shield: 34 (augmented)
+Runic Ward: 47 (augmented)
+--------
+Requires: Level 45, 34 Dex, 34 Int
+--------
+Sockets: S 
+--------
+Item Level: 53
+--------
++18% to Cold Resistance (rune)
+--------
+{ Prefix Modifier "Stallion's" (Tier: 4) - Speed }
+20% increased Movement Speed
+{ Prefix Modifier "Sanguine" (Tier: 7) - Life }
++39(30-39) to maximum Life
+{ Prefix Modifier "Aqua" (Tier: 4) - Mana }
++70(65-79) to maximum Mana
+{ Suffix Modifier "of the Prodigy" (Tier: 6) - Attribute }
++15(13-16) to Intelligence
+{ Suffix Modifier "of the Storm" (Tier: 6) - Elemental, Lightning, Resistance }
++16(16-20)% to Lightning Resistance
+{ Suffix Modifier "of the Furnace" (Tier: 4) - Elemental, Fire, Resistance }
++29(26-30)% to Fire Resistance

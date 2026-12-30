@@ -1,0 +1,26 @@
+Item Class: Waystones
+Rarity: Rare
+Rugged Order
+Waystone (Tier 15)
+--------
+Revives Available: 2 (augmented)
+Item Rarity: +16% (augmented)
+Pack Size: +7% (augmented)
+Monster Rarity: +18% (augmented)
+Monster Effectiveness: +13% (augmented)
+Waystone Drop Chance: +60% (augmented)
+--------
+Item Level: 82
+--------
+{ Prefix Modifier "Penetrating" (Tier: 1) }
+Monster Damage Penetrates 13(12-14)% Elemental Resistances
+{ Suffix Modifier "Shocking" (Tier: 1) }
+Area has patches of Shocked Ground - Unscalable Value
+{ Suffix Modifier "of Enduring" (Tier: 1) }
+Monsters are Armoured
+{ Suffix Modifier "of the Unwavering" (Tier: 1) }
+Monsters have 75(70-79)% increased Ailment Threshold
+Monsters have 67(60-69)% increased Stun Threshold
+--------
+Can be used in a Map Device, allowing you to enter a Map. Waystones can only be used once.
+

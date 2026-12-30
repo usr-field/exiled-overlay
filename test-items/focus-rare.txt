@@ -1,0 +1,29 @@
+Item Class: Foci
+Rarity: Rare
+Victory Emblem
+Runeforged Runed Focus
+--------
+Quality: +20% (augmented)
+Energy Shield: 83 (augmented)
+Runic Ward: 38 (augmented)
+--------
+Requires: Level 45, 64 Int
+--------
+Sockets: S 
+--------
+Item Level: 48
+--------
++40 to maximum Mana (rune)
+--------
+{ Prefix Modifier "Hissing" (Tier: 5) - Damage, Elemental, Lightning }
+41(35-44)% increased Lightning Damage
+{ Prefix Modifier "Shining" (Tier: 10) - Energy Shield }
++10(10-17) to maximum Energy Shield
+{ Prefix Modifier "Strong-Willed" (Tier: 6) - Energy Shield }
+33(27-42)% increased Energy Shield
+{ Suffix Modifier "of Sortilege" (Tier: 3) - Caster, Speed }
+21(21-24)% increased Cast Speed
+{ Suffix Modifier "of Bliss" (Tier: 3) - Mana }
+48(40-49)% increased Mana Regeneration Rate
+{ Suffix Modifier "of Rage" (Tier: 3) - Caster, Critical }
+20(20-24)% increased Critical Spell Damage Bonus

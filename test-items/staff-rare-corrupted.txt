@@ -1,0 +1,33 @@
+Item Class: Staves
+Rarity: Rare
+Havoc Gnarl
+Roaring Staff
+--------
+Quality: +20% (augmented)
+--------
+Requires: Level 50, 87 Int
+--------
+Sockets: S S 
+--------
+Item Level: 60
+--------
++1 to Level of all Spell Skills (rune)
+Gain 5% of Damage as Extra Damage of all Elements (rune)
+--------
+Grants Skill: Level 14 Unleash
+--------
+{ Prefix Modifier "Wizard's" (Tier: 5) - Mana, Damage, Caster }
+54(49-58)% increased Spell Damage
++53(49-56) to maximum Mana
+{ Prefix Modifier "Deadly" (Tier: 6) - Damage, Elemental, Lightning }
+Gain 27(26-30)% of Damage as Extra Lightning Damage
+{ Crafted Prefix Modifier "Incanter's" (Tier: 3) - Damage, Caster }
+175(149-188)% increased Spell Damage
+{ Suffix Modifier "of Rime" (Tier: 2) - Elemental, Cold, Caster, Gem }
++5(5-6) to Level of all Cold Spell Skills
+{ Desecrated Suffix Modifier "of Legerdemain" (Tier: 3) - Caster, Speed }
+43(38-43)% increased Cast Speed
+{ Suffix Modifier "of Success" (Tier: 8) - Life }
+Gain 5(4-6) Life per enemy killed
+--------
+Corrupted

@@ -1,0 +1,22 @@
+Item Class: Jewels
+Rarity: Unique
+Heart of the Well
+Diamond
+--------
+Limited to: 1
+--------
+Item Level: 82
+--------
+{ Desecrated Unique Modifier - Charm }
+Charms applied to you have 17(15-25)% increased Effect
+{ Desecrated Unique Modifier - Damage, Elemental, Fire }
+Gain 11(9-15)% of Damage as Extra Fire Damage
+{ Desecrated Unique Modifier - Damage, Caster, Critical }
+11(6-12)% increased Critical Spell Damage Bonus
+{ Desecrated Unique Modifier }
+3(2-3)% increased Cooldown Recovery Rate
+--------
+Countless souls scream in agonising harmony,
+forever sinking under the weight of the newly dead.
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.

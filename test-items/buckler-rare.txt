@@ -1,0 +1,27 @@
+Item Class: Bucklers
+Rarity: Rare
+Cataclysm Aegis
+Ancient Buckler
+--------
+Block chance: 25% (augmented)
+Evasion Rating: 383 (augmented)
+--------
+Requires: Level 75, 107 Dex
+--------
+Item Level: 79
+--------
+Grants Skill: Parry
+--------
+{ Prefix Modifier "Moth's" (Tier: 5) }
+14(14-20)% increased Evasion Rating
++16(14-24) to Stun Threshold
+{ Prefix Modifier "Adamant" (Tier: 1) }
+29(25-30)% increased Block chance
+{ Prefix Modifier "Illusion's" (Tier: 1) - Evasion }
+101(101-110)% increased Evasion Rating
+{ Suffix Modifier "of Thick Skin" (Tier: 10) }
++6(6-11) to Stun Threshold
+{ Suffix Modifier "of the Storm" (Tier: 6) - Elemental, Lightning, Resistance }
++18(16-20)% to Lightning Resistance
+{ Suffix Modifier "of the Panther" (Tier: 4) - Attribute }
++22(21-24) to Dexterity

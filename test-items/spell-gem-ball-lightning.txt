@@ -1,0 +1,38 @@
+Item Class: Skill Gems
+Rarity: Gem
+Ball Lightning
+--------
+Spell, AoE, Projectile, Sustained, Lightning, Duration, Chaining, Repeatable
+Level: 14
+Cost: 51 Mana
+Cast Time: 1.00s
+Critical Hit Chance: 9.00%
+--------
+Requires: Level 58, 103 Int
+--------
+Sockets: G G 
+--------
+Fire a slow-moving Projectile that moves through enemies. The Projectile itself does not Hit enemies, but repeatedly discharges bolts of Lightning at nearby enemies. Consumes a Fire Infusion if possible to slow down over time, create Ignited Ground as it travels, and explode dealing Fire damage in an Area after it dissipates.
+--------
+Deals 3 to 50 Lightning Damage
+Hits enemies in range every 0.2 seconds
+375% more chance to Shock
+Bolts target enemies within 1.8 metres
+--------
+Fire-Infused
+--------
+Critical Hit Chance: 7.00%
+--------
+Fire-Infused explosion radius is 2.6 metres
+Creates Ignited Ground every 0.35 seconds
+Fire-Infused explosion deals 257 to 385 Fire damage
+--------
+Ignited Ground
+--------
+Critical Hit Chance: 7.00%
+--------
+Ignited Ground radius is 0.9 metres
+Ignited Ground duration is 4 seconds
+Ignites as though dealing 317 to 475 Fire damage
+--------
+Skills can be managed in the Skills Panel.
